@@ -157,3 +157,16 @@ Do not commit private emails, credentials or environment secrets.
 ## Academic Disclaimer
 
 This project demonstrates email parsing, text preprocessing, feature extraction, machine-learning classification and application deployment concepts. It is intended for educational and demonstration purposes only.
+## Live Demo
+
+**Try the deployed application:**  
+https://spam-email-detector-sourav.streamlit.app/
+
+## Project Status
+
+- Model training: Completed
+- Model evaluation: Completed
+- Streamlit interface: Completed
+- GitHub repository: Published
+- Streamlit deployment: Successful
+- Live spam and legitimate email tests: Passed
