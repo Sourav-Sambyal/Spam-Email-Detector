@@ -1,0 +1,57 @@
+{
+  "dataset_rows": 4513,
+  "class_counts": {
+    "ham": 2722,
+    "spam": 1791
+  },
+  "train_rows": 3610,
+  "test_rows": 903,
+  "accuracy": 0.9767441860465116,
+  "precision_spam": 0.9912536443148688,
+  "recall_spam": 0.9497206703910615,
+  "f1_spam": 0.9700427960057061,
+  "confusion_matrix_labels": [
+    "ham",
+    "spam"
+  ],
+  "confusion_matrix": [
+    [
+      542,
+      3
+    ],
+    [
+      18,
+      340
+    ]
+  ],
+  "classification_report": {
+    "ham": {
+      "precision": 0.9678571428571429,
+      "recall": 0.9944954128440368,
+      "f1-score": 0.9809954751131221,
+      "support": 545.0
+    },
+    "spam": {
+      "precision": 0.9912536443148688,
+      "recall": 0.9497206703910615,
+      "f1-score": 0.9700427960057061,
+      "support": 358.0
+    },
+    "accuracy": 0.9767441860465116,
+    "macro avg": {
+      "precision": 0.9795553935860059,
+      "recall": 0.9721080416175492,
+      "f1-score": 0.9755191355594142,
+      "support": 903.0
+    },
+    "weighted avg": {
+      "precision": 0.9771328322501284,
+      "recall": 0.9767441860465116,
+      "f1-score": 0.9766532169509351,
+      "support": 903.0
+    }
+  },
+  "dataset_source": "Apache SpamAssassin Public Mail Corpus",
+  "split": "stratified 80/20; random_state=42",
+  "model": "TF-IDF + Multinomial Naive Bayes"
+}
